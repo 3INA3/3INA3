@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:4F46E5,100:06B6D4&height=175&section=header&text=Sina%20Shojaeian&fontSize=44&fontAlignY=40&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Technical%20Instructor%20%7C%20Educational%20Systems&descAlignY=62&descAlign=50" width="100%" alt="Sina Shojaeian Banner"/>
@@ -19,7 +19,8 @@
 
 ## 👋 About | درباره من
 
-**فارسی:** مهندس هوش مصنوعی و مدرس فنی؛ تمرکز من بر ساخت سامانه‌های مبتنی بر هوش مصنوعی و RAG، توسعه وب مدرن و طراحی ابزارهای آموزشی تعاملی برای یادگیری عمیق و کاربردی است.  
+**فارسی:** مهندس هوش مصنوعی و مدرس فنی؛ تمرکز من بر ساخت سامانه‌های مبتنی بر هوش مصنوعی و RAG، توسعه وب مدرن و طراحی ابزارهای آموزشی تعاملی برای یادگیری عمیق و کاربردی است.
+
 **English:** AI Engineer and technical instructor focused on RAG & AI systems, modern web engineering, and interactive educational tools designed for structured, practical learning.
 
 ---
@@ -38,6 +39,7 @@
 
 | Resource | Scope & Highlights | Links |
 | :--- | :--- | :--- |
+| **Python Programming** | آموزش جامع برنامه‌نویسی پایتون از پایه، همراه با توضیحات مرحله‌به‌مرحله، مثال‌های کاربردی و کدهای قابل اجرا<br>*Step-by-step Python programming with practical examples and executable code* | [🌐 Live Demo](https://3ina3.github.io/sina-notes/index1.html) · [💻 Source Code](https://github.com/3INA3/sina-notes/blob/main/index1.html) |
 | **Data Structures with Python** | از صفر تا درخت و گراف؛ تحلیل الگوریتم، پشته، صف، لیست پیوندی، درخت و گراف با کد پایتون<br>*Step-by-step from beginner to trees & graphs in Python* | [Demo](https://3ina3.github.io/sina-notes/) · [Hub Repo](https://github.com/3INA3/sina-notes) |
 | **Digital Logic Circuits** | جبر بول، جدول کارنو (۲ تا ۴ متغیره)، مدارهای ترکیبی، دیکودر، فلیپ‌فلاپ، شمارنده و رجیستر با حل تمرین<br>*Boolean algebra, K-maps, combinational & sequential circuits with exercises* | [Demo](https://3ina3.github.io/sina-notes/logic-circuits.html) · [Hub Repo](https://github.com/3INA3/sina-notes) |
 | **Computer Workshop (Win & macOS)** | جزوه و راهنمای کارگاه کامپیوتر شامل مفاهیم پایه، سیستم‌عامل و ابزارهای عملی (نسخه ویندوز و مک)<br>*Practical guide & lab notes for Windows and macOS* | [Win Demo](https://3ina3.github.io/sina-notes/computer-workshop.html) · [macOS Demo](https://3ina3.github.io/sina-notes/computer-workshop-macos.html) |
@@ -59,5 +61,7 @@
 <div align="center">
 
 **© 2026 Sina Shojaeian (`3INA3`)** · AI Engineer & Technical Instructor
+
+[![YouTube](https://img.shields.io/badge/YouTube-@SAJINO__1-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SAJINO_1)
 
 </div>
