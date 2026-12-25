@@ -1,11 +1,12 @@
  <div align="center">
 
 <!-- Header Banner -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:4F46E5,100:06B6D4&height=175&section=header&text=Sina%20Shojaeian&fontSize=44&fontAlignY=40&fontColor=ffffff&desc=AI%20Engineer%20%7C%20Technical%20Instructor%20%7C%20Educational%20Systems&descAlignY=62&descAlign=50" width="100%" alt="Sina Shojaeian Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI+%26+RAG+Applications;Interactive+Engineering+Labs+%26+Lecture+Notes;Python+%7C+TypeScript+%7C+FastAPI+%7C+Next.js+%7C+3D+Web" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI+%26+RAG+Applications;Interactive+Engineering+Labs+%26+Lecture+Notes;Python+%7C+TypeScript+%7C+FastAPI+%7C+Next.js+%7C+3D+Web" alt="Typing SVG"/>
 
 <br/><br/>
 
@@ -42,6 +43,7 @@
 | **Python Programming** | آموزش جامع برنامه‌نویسی پایتون از پایه، همراه با توضیحات مرحله‌به‌مرحله، مثال‌های کاربردی و کدهای قابل اجرا<br>*Step-by-step Python programming with practical examples and executable code* | [🌐 Live Demo](https://3ina3.github.io/sina-notes/index1.html) · [💻 Source Code](https://github.com/3INA3/sina-notes/blob/main/index1.html) |
 | **Data Structures with Python** | از صفر تا درخت و گراف؛ تحلیل الگوریتم، پشته، صف، لیست پیوندی، درخت و گراف با کد پایتون<br>*Step-by-step from beginner to trees & graphs in Python* | [Demo](https://3ina3.github.io/sina-notes/) · [Hub Repo](https://github.com/3INA3/sina-notes) |
 | **Digital Logic Circuits** | جبر بول، جدول کارنو (۲ تا ۴ متغیره)، مدارهای ترکیبی، دیکودر، فلیپ‌فلاپ، شمارنده و رجیستر با حل تمرین<br>*Boolean algebra, K-maps, combinational & sequential circuits with exercises* | [Demo](https://3ina3.github.io/sina-notes/logic-circuits.html) · [Hub Repo](https://github.com/3INA3/sina-notes) |
+| **Microprocessor Laboratory** | آموزش تعاملی آزمایشگاه ریزپردازنده، تحلیل کدها، پورت‌های ورودی و خروجی، صفحه‌کلید ۴×۴، دو سون‌سگمنت و آزمایش‌های عملی<br>*Interactive microprocessor laboratory tutorials covering code analysis, I/O ports, 4×4 keypad, dual seven-segment displays, and practical experiments* | [🌐 Live Demo](https://3ina3.github.io/microprocessor-lab-tutorials/) · [💻 Source Code](https://github.com/3INA3/microprocessor-lab-tutorials) |
 | **Computer Workshop (Win & macOS)** | جزوه و راهنمای کارگاه کامپیوتر شامل مفاهیم پایه، سیستم‌عامل و ابزارهای عملی (نسخه ویندوز و مک)<br>*Practical guide & lab notes for Windows and macOS* | [Win Demo](https://3ina3.github.io/sina-notes/computer-workshop.html) · [macOS Demo](https://3ina3.github.io/sina-notes/computer-workshop-macos.html) |
 | **Physics Lab II (Experiments 1–10)** | گزارش کار تعاملی آزمایشگاه فیزیک ۲ با جداول داده، محاسبه خطا، نمودار، پل وتستون، قانون اهم و چاپ A4<br>*Interactive reports for labs 1–10 with error analysis, charts & print layout* | [Demo](https://3ina3.github.io/physics2-lab-reports/) · [Repo](https://github.com/3INA3/physics2-lab-reports) |
 
@@ -60,8 +62,18 @@
 
 <div align="center">
 
-**© 2026 Sina Shojaeian (`3INA3`)** · AI Engineer & Technical Instructor
+## 🌐 SAJINO Academy | آکادمی ساجینو
+
+**Programming • Artificial Intelligence • Technology • Education**
 
 [![YouTube](https://img.shields.io/badge/YouTube-@SAJINO__1-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SAJINO_1)
+
+[![Instagram](https://img.shields.io/badge/Instagram-@sajino__1-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sajino_1/)
+
+*Learn • Build • Innovate*
+
+---
+
+**© 2026 Sina Shojaeian (`3INA3`)** · AI Engineer & Technical Instructor
 
 </div>
