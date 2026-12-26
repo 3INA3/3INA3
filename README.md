@@ -45,6 +45,7 @@
 | **Digital Logic Circuits** | جبر بول، جدول کارنو (۲ تا ۴ متغیره)، مدارهای ترکیبی، دیکودر، فلیپ‌فلاپ، شمارنده و رجیستر با حل تمرین<br>*Boolean algebra, K-maps, combinational & sequential circuits with exercises* | [Demo](https://3ina3.github.io/sina-notes/logic-circuits.html) · [Hub Repo](https://github.com/3INA3/sina-notes) |
 | **Microprocessor Laboratory** | آموزش تعاملی آزمایشگاه ریزپردازنده، تحلیل کدها، پورت‌های ورودی و خروجی، صفحه‌کلید ۴×۴، دو سون‌سگمنت و آزمایش‌های عملی<br>*Interactive microprocessor laboratory tutorials covering code analysis, I/O ports, 4×4 keypad, dual seven-segment displays, and practical experiments* | [🌐 Live Demo](https://3ina3.github.io/microprocessor-lab-tutorials/) · [💻 Source Code](https://github.com/3INA3/microprocessor-lab-tutorials) |
 | **Computer Workshop (Win & macOS)** | جزوه و راهنمای کارگاه کامپیوتر شامل مفاهیم پایه، سیستم‌عامل و ابزارهای عملی (نسخه ویندوز و مک)<br>*Practical guide & lab notes for Windows and macOS* | [Win Demo](https://3ina3.github.io/sina-notes/computer-workshop.html) · [macOS Demo](https://3ina3.github.io/sina-notes/computer-workshop-macos.html) |
+| **Operating Systems & Linux** | آموزش مقدماتی سیستم‌عامل و لینوکس، آشنایی با ترمینال، ساختار فایل‌ها، دستورات کاربردی، مدیریت پوشه‌ها و تمرین‌های عملی خط فرمان<br>*Beginner-friendly operating systems and Linux guide covering terminal fundamentals, file management, essential commands and practical CLI exercises* | [💻 Repository](https://github.com/3INA3/Operating-Systems-Linux) |
 | **Physics Lab II (Experiments 1–10)** | گزارش کار تعاملی آزمایشگاه فیزیک ۲ با جداول داده، محاسبه خطا، نمودار، پل وتستون، قانون اهم و چاپ A4<br>*Interactive reports for labs 1–10 with error analysis, charts & print layout* | [Demo](https://3ina3.github.io/physics2-lab-reports/) · [Repo](https://github.com/3INA3/physics2-lab-reports) |
 
 ---
@@ -66,9 +67,9 @@
 
 **Programming • Artificial Intelligence • Technology • Education**
 
-[![YouTube](https://img.shields.io/badge/YouTube-@SAJINO__1-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SAJINO_1)
+[![YouTube](https://img.shields.io/badge/YouTube-@sajino__168-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@sajino_168)
 
-[![Instagram](https://img.shields.io/badge/Instagram-@sajino__1-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sajino_1/)
+[![Instagram](https://img.shields.io/badge/Instagram-@sajino__168-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sajino_168/)
 
 *Learn • Build • Innovate*
 
