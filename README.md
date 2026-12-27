@@ -47,6 +47,7 @@
 | **Computer Workshop (Win & macOS)** | جزوه و راهنمای کارگاه کامپیوتر شامل مفاهیم پایه، سیستم‌عامل و ابزارهای عملی (نسخه ویندوز و مک)<br>*Practical guide & lab notes for Windows and macOS* | [Win Demo](https://3ina3.github.io/sina-notes/computer-workshop.html) · [macOS Demo](https://3ina3.github.io/sina-notes/computer-workshop-macos.html) |
 | **Operating Systems & Linux** | آموزش مقدماتی سیستم‌عامل و لینوکس، آشنایی با ترمینال، ساختار فایل‌ها، دستورات کاربردی، مدیریت پوشه‌ها و تمرین‌های عملی خط فرمان<br>*Beginner-friendly operating systems and Linux guide covering terminal fundamentals, file management, essential commands and practical CLI exercises* | [💻 Repository](https://github.com/3INA3/Operating-Systems-Linux) |
 | **Physics Lab II (Experiments 1–10)** | گزارش کار تعاملی آزمایشگاه فیزیک ۲ با جداول داده، محاسبه خطا، نمودار، پل وتستون، قانون اهم و چاپ A4<br>*Interactive reports for labs 1–10 with error analysis, charts & print layout* | [Demo](https://3ina3.github.io/physics2-lab-reports/) · [Repo](https://github.com/3INA3/physics2-lab-reports) |
+| **Computer Networks Lab** | آزمایشگاه تعاملی شبکه‌های کامپیوتری با تور سه‌بعدی، شبیه‌سازی روتر، سفر بسته‌های اطلاعاتی و آزمون‌های آموزشی<br>*Interactive computer networks laboratory featuring 3D visualization, router simulation, packet journey and interactive assessments* | [🌐 Live Demo](https://3ina3.github.io/Computer-Networks-Lab/) · [💻 Source Code](https://github.com/3INA3/Computer-Networks-Lab) |
 
 ---
 
